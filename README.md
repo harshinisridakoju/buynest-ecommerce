@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # E-Commerce App — Phase 1: Authentication System (MERN)
 
 This is Phase 1 of the full e-commerce build. It contains a complete,
@@ -142,3 +143,6 @@ curl http://localhost:5000/api/protected/dashboard \
 - Premium UI polish (glassmorphism, Framer Motion animations)
 
 Let me know when you're ready and I'll build the next phase.
+=======
+# buynest-ecommerce
+>>>>>>> 643ce7365dd1c90af80ec559ce39460a6c912a06
